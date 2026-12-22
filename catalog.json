@@ -2,7 +2,8 @@
   {
     "id": "canvas",
     "name": "智能无限画布",
-    "version": "0.9.0",
-    "sha256": "10fa87a2fc8ccefff93dc2be879739e8b9c0307ebaeac7b9ade27db8c20f6952"
+    "version": "0.11.0",
+    "pageSha256": "e33ead7f43178522242c6c8749317bd1acc8c6c71bb61a81ab0c866d43dd01c1",
+    "sha256": "d30331a82df2d759992cdb75c24a16598e2cbaa19ad9f838790358a1289fecb2"
   }
 ]
