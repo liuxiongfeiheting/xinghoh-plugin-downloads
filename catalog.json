@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "id": "canvas",
+    "name": "智能无限画布",
+    "version": "0.8.0",
+    "sha256": "f2d229b55e37b1e09117d8ab0a9c3144c46969bd08ffdcaab2098380cbb61ff9"
+  }
+]
