@@ -5,5 +5,13 @@
     "version": "0.16.0",
     "pageSha256": "f5281f5b5f46a8d15693eec16175642dd8bee9da1aa686e71ee13c8d9beec6ba",
     "sha256": "2bd193f956263402af30d59122258d831aa5e3085ce0c72a3fa38032090ccc01"
+  },
+  {
+    "id": "engine-hermes",
+    "kind": "engine",
+    "name": "HERMES",
+    "version": "0.1.0",
+    "sha256": "f6112110d6ee5389749b4ce7e2a7273636a6438bba2588e6e37eefc3b938897d",
+    "parts": 3
   }
 ]
