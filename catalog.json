@@ -13,5 +13,13 @@
     "version": "0.1.0",
     "sha256": "f6112110d6ee5389749b4ce7e2a7273636a6438bba2588e6e37eefc3b938897d",
     "parts": 3
+  },
+  {
+    "id": "engine-gemini",
+    "kind": "engine",
+    "name": "GEMINI",
+    "version": "0.1.0",
+    "sha256": "a917bce2cb3914b47971b527d5211dc07ae27ea2c58c49856168709dd53fe4d1",
+    "parts": 1
   }
 ]
