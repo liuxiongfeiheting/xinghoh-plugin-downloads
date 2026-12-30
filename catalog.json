@@ -10,8 +10,8 @@
     "id": "engine-hermes",
     "kind": "engine",
     "name": "HERMES",
-    "version": "0.1.0",
-    "sha256": "f6112110d6ee5389749b4ce7e2a7273636a6438bba2588e6e37eefc3b938897d",
+    "version": "0.1.1",
+    "sha256": "1a1d5db69237a82b98625d13534e974a788eb2841558a7a8253e6c718c885674",
     "parts": 3
   }
 ]
